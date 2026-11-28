@@ -1,9 +1,8 @@
 <?php
 declare(strict_types=1);
 
-/*
-- ITCS333 A4 starter — implement the three pure validation functions.
-- They are unit-tested by the autograder (tests/UnitTest.php).
+/**
+ * ITCS333 A4 — pure validation functions unit-tested by tests/UnitTest.php.
  */
 
 function validate_required(string $v): bool
